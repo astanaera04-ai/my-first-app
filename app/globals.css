@@ -162,8 +162,8 @@ main,
   background: var(--surface);
 }
 
-/* ---------- bot demo (Telegram-like chat) ---------- */
-.bot {
+/* ---------- model demo ---------- */
+.demo {
   margin: 0;
   background: var(--surface);
   border: 1px solid var(--line);
@@ -172,101 +172,119 @@ main,
   box-shadow: 0 24px 48px -24px rgb(15 36 51 / 0.35);
 }
 
-.bot-head {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.9rem 1.1rem;
+.demo-head {
+  padding: 1.1rem 1.4rem;
   border-bottom: 1px solid var(--line);
 }
 
-.bot-avatar {
-  display: grid;
-  place-items: center;
-  width: 2.4rem;
-  height: 2.4rem;
-  border-radius: 50%;
-  background: var(--sky);
-  color: #fff;
+.demo-title {
+  margin: 0;
   font-family: var(--font-display);
-  font-size: 0.8rem;
   font-weight: 700;
+  font-size: 1.05rem;
 }
 
-.bot-name {
-  margin: 0;
-  font-weight: 600;
-  line-height: 1.2;
-}
-
-.bot-status {
-  margin: 0;
-  font-size: 0.85rem;
-  color: var(--muted);
-  line-height: 1.2;
-}
-
-.bot-chat {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  padding: 1.5rem 1.1rem;
-  background: var(--chat);
-  min-height: 19rem;
-}
-
-.bubble {
-  margin: 0;
-  max-width: 85%;
-  padding: 0.7rem 0.9rem;
-  border-radius: 16px;
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-.bubble p {
-  margin: 0;
-}
-
-.bubble-me {
-  align-self: flex-end;
-  background: var(--sky-soft);
-  border-bottom-right-radius: 4px;
-}
-
-.bubble-bot {
-  align-self: flex-start;
-  background: var(--surface);
-  border-bottom-left-radius: 4px;
-}
-
-.bubble-bot code {
-  font-family: var(--font-code);
-  font-variant-numeric: tabular-nums;
-  background: var(--paper);
-  padding: 0.05rem 0.35rem;
-  border-radius: 4px;
-}
-
-.bubble-gap {
-  margin-top: 0.75rem !important;
-}
-
-.bubble-button {
-  display: block;
-  margin-top: 0.8rem;
-  padding: 0.5rem;
-  text-align: center;
-  border-radius: 8px;
-  background: var(--sky-soft);
-  color: var(--sky);
-  font-weight: 600;
+.demo-sub {
+  margin: 0.15rem 0 0;
   font-size: 0.9rem;
+  color: var(--muted);
 }
 
-.bot-caption {
-  padding: 0.75rem 1.1rem;
-  font-size: 0.85rem;
+.demo-body {
+  display: grid;
+  gap: 1.1rem;
+  padding: 1.4rem;
+}
+
+.demo-control {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.demo-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.demo-label b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.demo-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--sky);
+  cursor: pointer;
+}
+
+.demo-result {
+  margin-top: 0.4rem;
+  padding: 1rem 1.1rem;
+  border-radius: 14px;
+  background: var(--paper);
+}
+
+.demo-rank {
+  margin: 0 0 0.6rem;
+}
+
+.demo-rank b {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.demo-meter {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.demo-meter span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--sky);
+  transition: width 200ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-meter span {
+    transition: none;
+  }
+}
+
+.demo-verdict {
+  margin: 0.7rem 0 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.demo-verdict-flag {
+  color: var(--ink);
+}
+
+.demo-verdict-flag::before {
+  content: "";
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--sun);
+  box-shadow: 0 0 0 2px var(--ink);
+  vertical-align: 0.05rem;
+}
+
+.demo-caption {
+  padding: 0.75rem 1.4rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
   color: var(--muted);
 }
 

@@ -1,4 +1,4 @@
-import { BotDemo } from "./bot-demo";
+import { RiskDemo } from "./risk-demo";
 import { featured, profile, projects, skills } from "./data";
 
 function Stack({ items }: { items: string[] }) {
@@ -46,7 +46,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <BotDemo />
+          <RiskDemo />
         </section>
 
         <section id="projects" className="section" aria-labelledby="projects-title">

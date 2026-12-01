@@ -5,9 +5,9 @@ import "@fontsource-variable/unbounded";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Bek Urazbek — Software Engineering student",
+  title: "Bek Urazbek — data & machine learning",
   description:
-    "Portfolio of Bek Urazbek: Python Telegram bot, Java design patterns and algorithms, and web projects.",
+    "Portfolio of Bek Urazbek: machine learning, data analysis, Python and Java projects.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

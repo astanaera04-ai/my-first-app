@@ -2,8 +2,10 @@
 
 My personal portfolio site: who I am, my projects and how to contact me.
 
-The hero shows a working replica of the timer message from my
-[Study Tracker Telegram bot](https://github.com/astanaera04-ai/telegram-bot).
+The hero lets visitors try my start-of-year risk model from
+[student-performance-ml](https://github.com/astanaera04-ai/student-performance-ml). Every input
+combination was scored by the trained model in Python and exported to `app/risk-table.json`, so the
+page shows real model outputs without needing a server.
 
 ## Stack
 
@@ -19,7 +21,8 @@ The hero shows a working replica of the timer message from my
 app/
 ├── layout.tsx    # fonts, metadata
 ├── page.tsx      # the page: hero, projects, skills, contact
-├── bot-demo.tsx  # client component: live bot timer
+├── risk-demo.tsx   # client component: interactive model demo
+├── risk-table.json # model outputs exported from the ML project
 ├── data.ts       # all text content (edit here to update the site)
 └── globals.css   # palette, typography, layout
 ```
